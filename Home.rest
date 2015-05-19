@@ -5,7 +5,7 @@ Contents:
 
 `Installation instructions`_
 
-`Upgrade instruction`_
+`Upgrade instructions`_
 
 `Design docs for 0.3`_
 
